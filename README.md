@@ -1,16 +1,26 @@
 Smart India Hackathon Workshop
+
 Problem Statement Submission: SIH 26033
+
 Date: 23/10/26
+
 Reference Number: 26000161
+
 Name: Manoj N
+
 Problem Title
-SIH 26033: Multiple intermediaries reduce farmers’ earnings and increase consumer prices.
+
+            SIH 26033: Multiple intermediaries reduce farmers’ earnings and increase consumer prices.
+
 Problem Creator’s Organization
-Ministry of Consumer Affairs, Food & Public Distribution
+      Ministry of Consumer Affairs, Food & Public Distribution
+
 Theme
-Agriculture, FoodTech & Rural Development
+      Agriculture, FoodTech & Rural Development
+
 Problem Description
-Multiple layers of intermediaries between the farm gate and the consumer capture a large share of the final price. Farmers receive a small fraction of what consumers pay, while retail prices remain high because of inefficient handling, fragmented logistics, and information asymmetry. The problem statement expects a digital marketplace that connects farmers and Farmer Producer Organizations (FPOs) directly with consumers and bulk buyers, provides logistics support, and uses AI for demand forecasting and route optimization.
+              Multiple layers of intermediaries between the farm gate and the consumer capture a large share of the final price. Farmers receive a small fraction of what consumers pay, while retail prices remain high because of inefficient handling, fragmented logistics, and information asymmetry. The problem statement expects a digital marketplace that connects farmers and Farmer Producer Organizations (FPOs) directly with consumers and bulk buyers, provides logistics support, and uses AI for demand forecasting and route optimization.
+
 Expected Solution
 Connects farmers and FPOs directly with consumers and bulk buyers.
 Provides logistics support.
@@ -19,6 +29,7 @@ Expected Benefits
 Better prices for farmers.
 Lower prices for consumers.
 Reduced supply chain inefficiencies.
+
 Proposed Solution
 Our proposed solution is “KisanSetu Forward”, a pre-harvest demand-commitment marketplace. Instead of farmers harvesting first and searching for buyers later, the platform matches demand to supply before the crop is sown or harvested. Consumers, retailers, canteens, and bulk buyers place forward orders on the platform. An AI model forecasts district-level demand and pools these orders with the expected output of nearby FPOs. Farmers and FPOs then receive a committed buyer, a price agreed in advance, and a pickup slot, which removes most of the middlemen who exist only to absorb market uncertainty.
 1. Detailed Explanation of the Proposed Solution
