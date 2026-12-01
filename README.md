@@ -131,3 +131,5 @@ The following sources inform the problem analysis, the proposed model, and the t
 8.Digital Personal Data Protection Act, 2023, Government of India: https://www.meity.gov.in
 9.Google OR-Tools, vehicle routing documentation: https://developers.google.com/optimization
 10.Prophet, time-series forecasting library, Meta: https://facebook.github.io/prophet
+   <img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/477a1493-3893-4914-beea-362befe39ca0" />
+
